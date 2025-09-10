@@ -1,0 +1,79 @@
+/* libros.css */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f9fc;
+  color: #333;
+  margin: 20px;
+}
+
+/* === Estilos cuando se renderiza como HTML mediante XSLT === */
+.controls {
+  margin: 1rem 0;
+}
+.controls input {
+  padding: 0.5rem;
+  font-size: 1rem;
+  width: 280px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+.card { background: #fff; border: 1px solid #e1e5ea; border-radius: 10px; padding: 16px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+.card.hidden { display: none; }
+.isbn { font-size: 0.85rem; color: #666; }
+.title { font-weight: 700; font-size: 1.1rem; margin: 6px 0 2px; color: #2c3e50; }
+.meta { color: #555; font-size: 0.95rem; }
+.price { color: #27ae60; font-weight: bold; }
+.badge { display: inline-block; background: #f0f3f7; border: 1px solid #e1e5ea; border-radius: 999px; padding: 2px 8px; font-size: 0.8rem; margin-right: 6px; }
+
+/* === Estilos para visualizar XML sin XSLT (no usados ahora) === */
+library {
+  display: block;
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+book {
+  display: block;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+}
+
+book:last-child {
+  border-bottom: none;
+}
+
+title {
+  display: block;
+  font-weight: bold;
+  font-size: 1.3em;
+  margin-bottom: 5px;
+  color: #2c3e50;
+}
+
+author, year, genre, price, stock, format {
+  display: inline-block;
+  margin-right: 15px;
+  font-size: 0.95em;
+  color: #555;
+}
+
+author {
+  font-style: italic;
+}
+
+price {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+stock {
+  color: #c0392b;
+}

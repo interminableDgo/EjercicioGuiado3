@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="libros.xsl"?>
+<library>
+  <book isbn="978-0140449136">
+    <title>Crime and Punishment</title>
+    <author>Fyodor Dostoevsky</author>
+    <year>1866</year>
+    <genre>Fiction</genre>
+    <price>12.95</price>
+    <stock>15</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-0061120084">
+    <title>To Kill a Mockingbird</title>
+    <author>Harper Lee</author>
+    <year>1960</year>
+    <genre>Fiction</genre>
+    <price>7.19</price>
+    <stock>25</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-0307277671">
+    <title>The Road</title>
+    <author>Cormac McCarthy</author>
+    <year>2006</year>
+    <genre>Post-apocalyptic</genre>
+    <price>14.00</price>
+    <stock>10</stock>
+    <format>Hardcover</format>
+  </book>
+  <book isbn="978-0553213119">
+    <title>Pride and Prejudice</title>
+    <author>Jane Austen</author>
+    <year>1813</year>
+    <genre>Romance</genre>
+    <price>5.99</price>
+    <stock>20</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-0345339683">
+    <title>The Hobbit</title>
+    <author>J.R.R. Tolkien</author>
+    <year>1937</year>
+    <genre>Fantasy</genre>
+    <price>8.99</price>
+    <stock>30</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-0446310789">
+    <title>To Kill a Mockingbird</title>
+    <author>Harper Lee</author>
+    <year>1960</year>
+    <genre>Fiction</genre>
+    <price>9.99</price>
+    <stock>12</stock>
+    <format>Hardcover</format>
+  </book>
+  <book isbn="978-0374533557">
+    <title>Thinking, Fast and Slow</title>
+    <author>Daniel Kahneman</author>
+    <year>2011</year>
+    <genre>Psychology</genre>
+    <price>16.00</price>
+    <stock>8</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-0451524935">
+    <title>1984</title>
+    <author>George Orwell</author>
+    <year>1949</year>
+    <genre>Dystopian</genre>
+    <price>6.89</price>
+    <stock>14</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-0140449266">
+    <title>The Brothers Karamazov</title>
+    <author>Fyodor Dostoevsky</author>
+    <year>1880</year>
+    <genre>Philosophical fiction</genre>
+    <price>13.50</price>
+    <stock>9</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-1400032716">
+    <title>Beloved</title>
+    <author>Toni Morrison</author>
+    <year>1987</year>
+    <genre>Historical Fiction</genre>
+    <price>11.00</price>
+    <stock>7</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-0544003415">
+    <title>The Lord of the Rings</title>
+    <author>J.R.R. Tolkien</author>
+    <year>1954</year>
+    <genre>Fantasy</genre>
+    <price>22.99</price>
+    <stock>20</stock>
+    <format>Hardcover</format>
+  </book>
+  <book isbn="978-0307387899">
+    <title>The Kite Runner</title>
+    <author>Khaled Hosseini</author>
+    <year>2003</year>
+    <genre>Fiction</genre>
+    <price>14.99</price>
+    <stock>18</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-0141182803">
+    <title>Brave New World</title>
+    <author>Aldous Huxley</author>
+    <year>1932</year>
+    <genre>Dystopian</genre>
+    <price>9.00</price>
+    <stock>11</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-0060850524">
+    <title>Fahrenheit 451</title>
+    <author>Ray Bradbury</author>
+    <year>1953</year>
+    <genre>Science Fiction</genre>
+    <price>10.99</price>
+    <stock>13</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-0141439600">
+    <title>Jane Eyre</title>
+    <author>Charlotte Brontë</author>
+    <year>1847</year>
+    <genre>Gothic</genre>
+    <price>7.95</price>
+    <stock>15</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-0553386790">
+    <title>A Game of Thrones</title>
+    <author>George R.R. Martin</author>
+    <year>1996</year>
+    <genre>Fantasy</genre>
+    <price>9.99</price>
+    <stock>22</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-0143128540">
+    <title>The Martian</title>
+    <author>Andy Weir</author>
+    <year>2011</year>
+    <genre>Science Fiction</genre>
+    <price>15.99</price>
+    <stock>19</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-0316769488">
+    <title>The Catcher in the Rye</title>
+    <author>J.D. Salinger</author>
+    <year>1951</year>
+    <genre>Fiction</genre>
+    <price>8.99</price>
+    <stock>10</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-0062315007">
+    <title>The Alchemist</title>
+    <author>Paulo Coelho</author>
+    <year>1988</year>
+    <genre>Adventure</genre>
+    <price>10.99</price>
+    <stock>24</stock>
+    <format>Paperback</format>
+  </book>
+  <book isbn="978-0307455925">
+    <title>Life of Pi</title>
+    <author>Yann Martel</author>
+    <year>2001</year>
+    <genre>Adventure</genre>
+    <price>12.99</price>
+    <stock>17</stock>
+    <format>Paperback</format>
+  </book>
+</library>
+
